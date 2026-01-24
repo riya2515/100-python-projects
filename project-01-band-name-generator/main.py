@@ -1,1 +1,6 @@
-print("Welcome")
+print("Welcome to Band Name Generator")
+a=input("Which city do you belong from?\n")
+print(a)
+b=input("What is your pet name\n")
+print(b)
+print("Your band name is "+a+b)
